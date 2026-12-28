@@ -44,7 +44,7 @@ O último comando replica os experimentos no MLflow local. O [registro de experi
 | M2 · Exploração | [Notebook de EDA](notebooks/01_Analise_Exploratoria.ipynb) |
 | M3 · Modelagem | [Relatório](entregas/03_Relatorio_de_Modelagem.pdf), [notebook](notebooks/02_Modelagem.ipynb) e [log](experiments_log.md) |
 | M4 · Dashboard e SHAP | [Aplicativo Streamlit](app/app.py) e [notebook SHAP](notebooks/03_Interpretabilidade.ipynb) |
-| M5 · Apresentação | [Slides da apresentação](entregas/05_Apresentacao_Tecendo_Redes.pptx) |
+| M5 · Apresentação | [Baixar slides em PowerPoint](entregas/05_Apresentacao_Tecendo_Redes.pptx?raw=1) · [Ver slides em PDF](entregas/05_Apresentacao_Tecendo_Redes.pdf) |
 
 A reflexão individual acompanha a entrega ao Moodle em arquivo separado.
 
