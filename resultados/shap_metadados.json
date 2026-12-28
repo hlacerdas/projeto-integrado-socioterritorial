@@ -1,0 +1,6 @@
+{
+  "escala": "escore de abandono",
+  "tipo": "rf",
+  "n_referencia_treino": 128,
+  "n_amostra_teste": 320
+}
