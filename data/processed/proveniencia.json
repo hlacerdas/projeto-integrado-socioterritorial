@@ -1,0 +1,23 @@
+{
+  "ano": 2025,
+  "ambito": "Escolas públicas ativas com oferta comum dos anos finais, Minas Gerais",
+  "escolas_censo_elegiveis": 4301,
+  "escolas_rendimento_mg_todas_etapas": 10433,
+  "duplicatas_chave_censo_elegivel": 0,
+  "duplicatas_chave_rendimento": 0,
+  "duplicatas_base_final": 0,
+  "censo_com_chave_no_rendimento": 4301,
+  "censo_sem_chave_no_rendimento": 0,
+  "taxas_ausentes_apos_cruzamento": 0,
+  "taxas_sem_valor_em_chaves_pareadas": 0,
+  "escolas_mg_com_alvo": 4301,
+  "escolas_serro_elegiveis": 8,
+  "escolas_serro_com_alvo": 8,
+  "escolas_serro_taxa_positiva": 5,
+  "escolas_serro_com_coordenada": 8,
+  "arquivos_de_origem": {
+    "censo_escolar_2025.zip": "ad2c389160be5cf6b8e32257677e9b5657f01d10a342355ad9757bfecd2fc90a",
+    "tx_rend_escolas_2025.zip": "483335234fed7d3f1880d00eefb1f0e1d23ffc3807c1c7f6caf9795db63e0b92",
+    "escolas_serro.csv": "7b85c2a5d638d331c295f1254720e431c4dce34d5c21efade6336c4e1e6311fc"
+  }
+}
