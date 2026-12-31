@@ -1,0 +1,28 @@
+Reflexão individual
+Hudson Lacerda · Projeto Integrado em Ciência de Dados · Unimontes
+Minha contribuição para este trabalho parte de uma atividade que já desenvolvo
+profissionalmente. Como Analista de Dados Socioterritoriais no projeto Tecendo Redes de Proteção, em
+Serro, pelo Instituto CRIASER, trabalhei no planejamento do diagnóstico, na elaboração de instrumentos, na definição de
+indicadores e na organização de bases públicas para consulta no painel. Para a disciplina,
+delimitei uma pergunta que pudesse ser respondida com dados escolares do Inep: se as
+características das escolas ajudam a identificar aquelas com taxa registrada de abandono nos
+anos finais do ensino fundamental.
+A delimitação mudou a forma como olhei para o problema. No trabalho de campo, a escola é uma
+unidade de articulação com famílias e serviços da rede de proteção. No modelo, ela passa a
+constituir uma observação com variáveis específicas e uma taxa administrativa. A competência
+que mais precisei desenvolver foi estabelecer essa passagem de forma verificável, documentando
+o que entrou na base, o que foi excluído e o que a variável-alvo permite afirmar.
+A decisão mais difícil foi ampliar a base para Minas Gerais. Queria manter a referência do
+município, mas o cruzamento final deixou oito escolas elegíveis em Serro. Usei o recorte
+municipal para demonstração e preservei um teste estadual com municípios separados do treino.
+O resultado estadual pareceu favorável quando observado apenas pelo recall agregado. Por zona,
+a diferença foi acentuada: o modelo detectou três das dezoito escolas rurais com taxa positiva no
+teste. Também ficou claro que o limiar adotado geraria mais revisões do que uma equipe
+provavelmente conseguiria realizar de uma vez. Essas duas evidências mudam a forma como
+apresento o produto.
+No próximo projeto, eu incluiria mais de um ano letivo, avaliaria o problema com uma amostra
+rural maior e pactuaria a capacidade de revisão com os usuários antes de definir o limiar.
+Também compararia a triagem sugerida com a rotina que a equipe já utiliza. Hoje, vejo o painel
+como uma forma de organizar dados e questões para a escuta institucional. Para decidir se uma
+escola precisa de uma ação, eu levaria em conta a interpretação dos indicadores pela própria
+comunidade escolar e pela rede de proteção.
